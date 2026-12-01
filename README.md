@@ -1,5 +1,7 @@
 # CNN Accelerator in Verilog
 
+![cnn-accelerator technical overview](docs/figure.jpg)
+
 **Subject: Machine Learning and Computer Vision**
 
 Digit recognition network trained in NumPy, quantised to 8-bit and implemented as a Verilog inference engine.
